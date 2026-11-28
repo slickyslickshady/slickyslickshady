@@ -13,12 +13,12 @@
 
 ### 🧑‍💻 About me
 
-- 🎓 Computer Science graduate from **Middle East University (MEU)**, Amman, Jordan
+- 🎓 Computer Science 
 - 🔭 I build web apps, mobile apps, PWAs, desktop utilities and small tools that solve real problems
 - 🛃 Graduation project: **Swift Customs**, a customs clearance accounting system built on Oracle APEX & PL/SQL, integrated with Jordan's **JoFotara** e-invoicing platform (graded **A**)
 - 🎮 I run an Arabic gaming YouTube channel: [@0slicky](https://www.youtube.com/@0slicky)
 - 💼 **Open to work**: full stack / web / mobile developer roles
-- 📫 Reach me: **your-email@example.com**
+- 📫 Reach me: **osama234542@gmail.com**
 
 ---
 
